@@ -1,0 +1,23 @@
+{
+ "genes": [
+  "CD34",
+  "LAT2",
+  "HSH2D",
+  "TPM4",
+  "ERG",
+  "CDK6",
+  "P2RX1",
+  "SSBP2",
+  "DAPK1",
+  "SYNE2",
+  "FYB1",
+  "SAMHD1",
+  "SLFN5",
+  "IL10RA",
+  "ETS1",
+  "THEMIS"
+ ],
+ "source": "GSE161895 stem-like vs mature DEG, avoidance-filtered, bulk direction-consistency checked (dropped STMN1/IL32/TC2N/SAMD3)",
+ "direction_check": "per-gene: sign(scRNA logFC) == sign(bulk Spearman cor with MRD29 in TARGET n=265); 16/20 passed",
+ "date": "2026-11-08"
+}

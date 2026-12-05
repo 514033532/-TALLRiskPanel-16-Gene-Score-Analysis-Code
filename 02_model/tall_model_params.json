@@ -1,0 +1,125 @@
+{
+ "name": "TALLRiskPanel",
+ "genes": [
+  "CD34",
+  "LAT2",
+  "HSH2D",
+  "TPM4",
+  "ERG",
+  "CDK6",
+  "P2RX1",
+  "SSBP2",
+  "DAPK1",
+  "SYNE2",
+  "FYB1",
+  "SAMHD1",
+  "SLFN5",
+  "IL10RA",
+  "ETS1",
+  "THEMIS"
+ ],
+ "primary_label": "MRD_D29>=0.01pct",
+ "weights_mrd": {
+  "CD34": 0.54744,
+  "LAT2": 1.0038,
+  "HSH2D": 1.10067,
+  "TPM4": 0.41392,
+  "ERG": 0.1788,
+  "CDK6": 0.18946,
+  "P2RX1": 0.35869,
+  "SSBP2": 0.22668,
+  "DAPK1": 0.30534,
+  "SYNE2": -0.70595,
+  "FYB1": -0.80902,
+  "SAMHD1": -0.13727,
+  "SLFN5": -0.73103,
+  "IL10RA": -0.20587,
+  "ETS1": -0.25535,
+  "THEMIS": -0.6965
+ },
+ "intercept_b_mrd": -0.79448,
+ "linear_threshold_mrd": 0.59425,
+ "hgb_prob_threshold_mrd": 0.44174,
+ "hgb_params": {
+  "max_iter": 200,
+  "max_leaf_nodes": 8,
+  "learning_rate": 0.08
+ },
+ "ref_cohorts": {
+  "TARGET": {
+   "CD34": {
+    "mean": 1.387066,
+    "sd": 1.548434
+   },
+   "LAT2": {
+    "mean": 3.418883,
+    "sd": 1.484512
+   },
+   "HSH2D": {
+    "mean": 3.402208,
+    "sd": 1.648498
+   },
+   "TPM4": {
+    "mean": 4.822278,
+    "sd": 0.855948
+   },
+   "ERG": {
+    "mean": 3.793975,
+    "sd": 1.038361
+   },
+   "CDK6": {
+    "mean": 7.289626,
+    "sd": 0.727866
+   },
+   "P2RX1": {
+    "mean": 3.905723,
+    "sd": 0.889992
+   },
+   "SSBP2": {
+    "mean": 4.426428,
+    "sd": 0.612802
+   },
+   "DAPK1": {
+    "mean": 3.797275,
+    "sd": 1.196688
+   },
+   "SYNE2": {
+    "mean": 3.971983,
+    "sd": 1.064539
+   },
+   "FYB1": {
+    "mean": 4.680007,
+    "sd": 1.186448
+   },
+   "SAMHD1": {
+    "mean": 1.36046,
+    "sd": 0.900353
+   },
+   "SLFN5": {
+    "mean": 2.737693,
+    "sd": 1.507657
+   },
+   "IL10RA": {
+    "mean": 2.116901,
+    "sd": 1.035634
+   },
+   "ETS1": {
+    "mean": 5.982291,
+    "sd": 0.899611
+   },
+   "THEMIS": {
+    "mean": 2.629679,
+    "sd": 1.956331
+   }
+  },
+  "_n": 265
+ },
+ "cv_auc_hgb_mrd": 0.7508,
+ "cv_auc_linear_mrd": 0.7722,
+ "cv_auc_hgb_event": 0.4009,
+ "cv_auc_linear_event": 0.6572,
+ "dual_engine_agreement_mrd": 0.8113,
+ "guangzhou_spearman_D19": 0.681,
+ "guangzhou_spearman_D46": 0.393,
+ "note": "z=(log2(FPKM-UQ+1)-mean)/sd per reference cohort; dual engine: HGB prob + nearest centroid S=sum(w*z)+b; 16/20 genes passed direction-consistency check"
+}
